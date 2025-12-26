@@ -1,4 +1,4 @@
-package routes
+package setting
 
 import (
 	"kenmec/jimmy/db"
@@ -10,10 +10,9 @@ import (
 
 
 func RegisterSetting(rg *gin.RouterGroup, q *db.Queries){
-
-	setting:= rg.Group("/setting")
-	{
-		setting.GET("/all-loc", func(ctx *gin.Context) {
+	
+	
+		rg.GET("/all-loc", func(ctx *gin.Context) {
 			data, err := q.AllTitleBridgeLoc(ctx)
 
 			if err != nil {
@@ -29,7 +28,7 @@ func RegisterSetting(rg *gin.RouterGroup, q *db.Queries){
 			})
 
 		})
-	}
+	
 
 
 }

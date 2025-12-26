@@ -30,7 +30,7 @@ func main(){
  
   apiRoute := r.Group("/api")
   
-  routes.RegisterSetting(apiRoute, q)
+  routes.RegisterUnderApi(apiRoute, q)
  
 
 
